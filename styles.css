@@ -1,0 +1,44 @@
+body {
+    font-family:'Times New Roman', Times, serif;
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(to bottom, #d87ad0e5, #9160d1c0);
+    color: #333;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 1vh;
+}
+
+.infografia {
+    
+    text-align: center;
+    background-color: rgba(255, 255, 255, 0.9);
+    border-radius: 20px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.5);
+    width: 90%;
+    max-width: 800px;
+    font-size: 2.5rem;
+    margin-bottom:10px;
+    color:#bb64c7;
+}
+p{
+    font-size:1.2rem;
+    margin-bottom:20px;
+    color:#34495e;
+}
+.infografia img{
+    width:100%;
+    height: auto;
+    border-bottom:5px solid#f0f0f0
+}
+.infografia h2{
+    margin:10px 0;
+    font-size:15rem;
+    color:#000;
+}
+.infografia .info{
+    padding:10px,
+    font-size:1 rem;
+    color:#555;
+}
